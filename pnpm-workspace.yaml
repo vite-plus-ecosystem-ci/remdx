@@ -6,8 +6,8 @@ onlyBuiltDependencies:
   - esbuild
   - unrs-resolver
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
-  vite-plus: 1.7.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
+  vite-plus: 0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
 overrides:
   vite@*: 'catalog:'
 peerDependencyRules:
@@ -19,3 +19,20 @@ peerDependencyRules:
     vite: '*'
 minimumReleaseAgeExclude:
   - '@nkzw/oxlint-config@3.0.0'
+  - '@voidzero-dev/vite-plus-core@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-darwin-arm64@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-darwin-x64@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-linux-arm64-gnu@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-linux-arm64-musl@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-linux-x64-gnu@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-linux-x64-musl@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-win32-arm64-msvc@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@voidzero-dev/vite-plus-win32-x64-msvc@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7'
+  - '@yuku-toolchain/darwin-arm64@0.30.1'
+  - '@yuku-toolchain/darwin-x64@0.30.1'
+  - '@yuku-toolchain/linux-arm64@0.30.1'
+  - '@yuku-toolchain/linux-x64@0.30.1'
+  - '@yuku-toolchain/win32-arm64@0.30.1'
+  - '@yuku-toolchain/win32-x64@0.30.1'
+  - vite-plus@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
+  - yuku@0.30.1
